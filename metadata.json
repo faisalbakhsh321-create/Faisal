@@ -1,0 +1,6 @@
+{
+  "name": "PalmAI",
+  "description": "An advanced AI-powered palm reading app designed to scan and analyze your palm, generating detailed insights into your personal, career, relationship, and lifestyle pathways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
